@@ -11,7 +11,7 @@ print("=" * 60)
 
 # 测试 1: RLE 解码
 print("\n测试 1: RLE 解码")
-test_data = bytes([0x06, 0x03, 0x05, 0x01, 0x02, 0x03])
+test_data = bytes([0x06, 0x03, 0x07, 0x01, 0x02, 0x03])
 result = rle_decode_gpu(test_data)
 expected = [3, 3, 3, 1, 2, 3]
 print(f"结果: {result}")
